@@ -1,4 +1,3 @@
-import react from "react";
 import "./contact.css";
 
 function Contact() {
@@ -15,14 +14,12 @@ function Contact() {
     <div className="contact-page">
 
       {/* Contact Banner */}
-
       <section className="contact-banner">
         <h1>Contact Us</h1>
         <p>Home / Contact</p>
       </section>
 
       {/* Contact Section */}
-
       <section className="container contact-section">
 
         <div className="section-title">
@@ -37,7 +34,6 @@ function Contact() {
         <div className="contact-wrapper">
 
           {/* Contact Information */}
-
           <div className="contact-info">
 
             <h2>Let's Talk</h2>
@@ -82,7 +78,6 @@ function Contact() {
           </div>
 
           {/* Contact Form */}
-
           <div className="contact-form-box">
 
             <h2>Send Us A Message</h2>
@@ -116,7 +111,7 @@ function Contact() {
                 rows="5"
                 placeholder="Write Your Message..."
                 required
-              ></textarea>
+              />
 
               <button type="submit" className="contact-submit">
                 Send Message
@@ -131,7 +126,6 @@ function Contact() {
       </section>
 
       {/* Contact CTA */}
-
       <section className="contact-cta">
         <h2>Enjoy Delicious Food With Foodies!</h2>
         <p>Fresh food, amazing taste and excellent service.</p>
