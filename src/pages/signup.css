@@ -1,0 +1,121 @@
+.signup-container {
+  min-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fff7f2, #ffe2d1);
+  padding: 32px 20px;
+}
+
+.signup-box {
+  width: 100%;
+  max-width: 460px;
+  padding: 34px;
+  background: #fff;
+  border: 1px solid #f3e5dc;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(80, 45, 25, 0.12);
+}
+
+.signup-box > h1,
+.signup-box > h2,
+.signup-box > p {
+  text-align: center;
+}
+
+.signup-box > h1 {
+  margin-bottom: 12px;
+  color: #ff6b35;
+  font-size: 30px;
+}
+
+.signup-box > h2 {
+  color: #292929;
+  font-size: 25px;
+}
+
+.signup-box > p {
+  margin: 8px 0 22px;
+  color: #777;
+}
+
+.signup-box form > label:not(.signup-show-password) {
+  display: block;
+  margin: 14px 0 7px;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.signup-box form > input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.signup-box form > input:focus {
+  border-color: #ff6b35;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.12);
+}
+
+.signup-show-password {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.signup-show-password input {
+  accent-color: #ff6b35;
+}
+
+.signup-box form > button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #ff6b35;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.signup-box form > button:hover {
+  background: #e64d1c;
+}
+
+.signup-box .signup-message {
+  min-height: 20px;
+  margin: 14px 0 0;
+  color: #a33a20;
+  font-size: 14px;
+}
+
+.signup-box .signup-login-text {
+  margin: 14px 0 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.signup-login-text a {
+  color: #e95727;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.signup-login-text a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .signup-box {
+    padding: 26px 20px;
+  }
+}

@@ -1,0 +1,54 @@
+.manage-users table {
+  width: 100%;
+  min-width: 500px;
+  border-collapse: collapse;
+}
+
+.manage-users th,
+.manage-users td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.manage-users th {
+  background: #f5f5f5;
+}
+
+.manage-users .user-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.manage-users .user-form input {
+  flex: 1 1 180px;
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.manage-users .user-form button,
+.manage-users .user-actions button {
+  padding: 9px 13px;
+  border: none;
+  border-radius: 5px;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+}
+
+.manage-users .user-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.manage-users .user-actions .delete-user-btn {
+  background: #e74c3c;
+}
+
+.manage-users .user-form-message {
+  color: #e74c3c;
+}

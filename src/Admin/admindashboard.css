@@ -1,0 +1,191 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.admin-sidebar {
+  width: 250px;
+  background: #222d32;
+  color: white;
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.admin-sidebar h2 {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.admin-sidebar button {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: white;
+  text-align: left;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.admin-sidebar button:hover {
+  background: #ff512f;
+}
+
+.admin-sidebar .admin-logout {
+  margin-top: auto;
+  background: #e74c3c;
+  text-align: center;
+}
+
+/* Main */
+.admin-main {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.admin-header h1 {
+  color: #333;
+}
+
+.admin-header p {
+  color: #666;
+}
+
+/* Statistics */
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 5px solid #ff512f;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.stat-card h3 {
+  color: #555;
+  font-size: 16px;
+}
+
+.stat-card h2 {
+  color: #ff512f;
+  font-size: 28px;
+}
+
+/* Panel */
+.admin-panel {
+  background: white;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.admin-panel h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.recent-orders-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.recent-orders-link {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #ff512f;
+  color: white;
+  cursor: pointer;
+}
+
+/* Tables */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.recent-orders-table {
+  width: 100%;
+  min-width: 500px;
+  border-collapse: collapse;
+}
+
+.recent-orders-table th,
+.recent-orders-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.recent-orders-table th {
+  background: #f5f5f5;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .admin-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .admin-layout {
+    flex-direction: column;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+  }
+
+  .admin-sidebar .admin-logout {
+    margin-top: 10px;
+  }
+
+  .admin-main {
+    padding: 15px;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .recent-orders-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
