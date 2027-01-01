@@ -2,7 +2,7 @@
   "name": "bevan2141",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://bevan2141.github.io/bevan2141",
+  "homepage": "https://patelbevan26.github.io/foodordering",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",

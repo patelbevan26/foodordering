@@ -1,5 +1,14 @@
 # Getting Started with Create React App
 
+## Deploying to GitHub Pages
+
+This project is configured for `https://patelbevan26.github.io/foodordering`.
+The GitHub Actions workflow builds and publishes the site whenever changes are
+pushed to `master`. In the repository's **Settings > Pages**, set the build
+and deployment source to **GitHub Actions**. The first deployment runs after
+the workflow is pushed to GitHub; its status is available in the **Actions**
+tab.
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
